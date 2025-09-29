@@ -1,0 +1,13 @@
+platform :ios, '13.0'
+require_relative '../flutter/packages/flutter_tools/bin/podhelper'
+
+use_frameworks!
+use_modular_headers!
+
+target 'Runner' do
+  use_frameworks!
+  use_modular_headers!
+  flutter_application_path = '../'
+  eval(File.read(File.join(flutter_application_path, '.flutter-plugins-dependencies')))
+  flutter_install_all_ios_pods
+end

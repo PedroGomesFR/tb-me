@@ -1,0 +1,433 @@
+{
+
+  "app": {
+    "title": "TB&Me",
+    "home": "Home",
+    "medications": "Medicinali",
+    "quiz": "Quiz",
+    "information": "Informazione",
+    "calendar": "Calendario",
+    "settings": "Impostazioni",
+    "description": "Applicazione dedicata al monitoraggio del trattamento della tubercolosi"
+  },
+  "home": {
+    "welcome": "Benvenuto!",
+    "medications_today": "medicinale(i) da prendere oggi",
+    "daily_dashboard": "Dashboard giornaliero",
+    "no_medications": "Nessun medicinale configurato",
+    "configure_medications": "Vai alla scheda Medicinali per configurare il tuo dosaggio",
+    "daily_statistics": "Statistiche giornaliere",
+    "confirm_taking": "Conferma l'assunzione",
+    "mark_as_taken": "Segna",
+    "mark_taken": "Segna\ncome preso",
+    "tablets": "compressa(e)",
+    "current_stock": "Scorta attuale",
+    "stock_after": "Scorta dopo l'assunzione",
+    "stock": "Scorta",
+    "marked_as_taken": "segnato come preso",
+    "insufficient_stock": "Scorta insufficiente! Solo",
+    "tablets_remaining": "compressa(e) rimanente(i)",
+    "take_on_empty_stomach": "Prendere a stomaco vuoto",
+    "status": {
+      "taken": "Preso",
+      "upcoming": "In arrivo",
+      "now": "Ora",
+      "missed": "Mancato"
+    }
+  },
+  "date": {
+    "monday": "Lunedì",
+    "tuesday": "Martedì",
+    "wednesday": "Mercoledì",
+    "thursday": "Giovedì",
+    "friday": "Venerdì",
+    "saturday": "Sabato",
+    "sunday": "Domenica",
+    "january": "Gennaio",
+    "february": "Febbraio",
+    "march": "Marzo",
+    "april": "Aprile",
+    "may": "Maggio",
+    "june": "Giugno",
+    "july": "Luglio",
+    "august": "Agosto",
+    "september": "Settembre",
+    "october": "Ottobre",
+    "november": "Novembre",
+    "december": "Dicembre",
+    "monday_short": "Lun",
+    "tuesday_short": "Mar",
+    "wednesday_short": "Mer",
+    "thursday_short": "Gio",
+    "friday_short": "Ven",
+    "saturday_short": "Sab",
+    "sunday_short": "Dom"
+  },
+  "medications": {
+    "available_title": "Medicinali disponibili",
+    "add_button": "Aggiungi",
+    "my_posology": "La mia posologia",
+    "no_medication": "Nessun medicinale aggiunto alla tua posologia",
+    "fasting": "A stomaco vuoto",
+    "tablets": "compressa(e)",
+    "stock": "Scorta",
+    "delete": "Elimina",
+    "add_dialog_title": "Aggiungi",
+    "time_format": "Formato dell'ora",
+    "time": "Ora",
+    "change": "Modifica",
+    "tablets_count": "Compresse",
+    "take_fasting": "Prendere a stomaco vuoto",
+    "delete_confirmation": "Conferma l'eliminazione",
+    "delete_question": "Sei sicuro di voler eliminare questo medicinale dalla tua posologia?",
+    "details": {
+      "description": "Descrizione",
+      "side_effects": "Effetti collaterali",
+      "advice": "Consiglio",
+      "see_documentation": "Vedi documentazione",
+      "enlarge_hint": "Premere per ingrandire",
+      "close": "Chiudi"
+    },
+    "pdf": {
+      "documentation_title": "Documentazione PDF",
+      "document_available": "Documento PDF disponibile",
+      "file": "File",
+      "view": "Visualizza",
+      "download": "Scarica",
+      "reading_title": "Lettura del documento",
+      "download_web_only": "Download disponibile solo su mobile",
+      "storage_permission": "Permesso di archiviazione richiesto per il download",
+      "downloaded": "PDF scaricato",
+      "download_error": "Errore di download",
+      "view_error": "Errore durante l'apertura del PDF",
+      "pdf_render_error": "Errore di rendering del PDF"
+    },
+    "image": {
+      "not_available": "Immagine non disponibile",
+      "tap_to_close": "Tocca per chiudere"
+    },
+    "time_label": "Ora",
+    "drugs": {
+      "rifadine": {
+        "description": "Antibiotico antitubercolare di prima linea",
+        "side_effects": "Urina arancione, nausea, disturbi epatici",
+        "advice": "Da prendere a stomaco vuoto, 1 ora prima o 2 ore dopo il pasto"
+      },
+      "rifater": {
+        "description": "Combinazione fissa di rifampicina, isoniazide e pirazinamide",
+        "side_effects": "Disturbi digestivi, mal di testa, affaticamento",
+        "advice": "Combinazione di 3 medicinali in 1 compressa"
+      },
+      "rifinah": {
+        "description": "Associazione di rifampicina e isoniazide",
+        "side_effects": "Colorazione arancione delle urine, nausea",
+        "advice": "Da prendere al mattino a stomaco vuoto preferibilmente"
+      },
+      "dexambutol": {
+        "description": "Antitubercolare di seconda linea",
+        "side_effects": "Disturbi visivi, neuropatia ottica",
+        "advice": "Monitoraggio oftalmologico necessario"
+      },
+      "myambutol": {
+        "description": "Etambutolo, antitubercolare batteriostatico",
+        "side_effects": "Neurite ottica, disturbi della vista",
+        "advice": "Controllo della vista raccomandato"
+      },
+      "pirilene": {
+        "description": "Pirazinamide, antitubercolare",
+        "side_effects": "Disturbi epatici, artralgie",
+        "advice": "Monitoraggio epatico necessario"
+      },
+      "rimactan": {
+        "description": "Rifampicina, antibiotico antitubercolare",
+        "side_effects": "Colorazione arancione delle secrezioni",
+        "advice": "Da prendere lontano dai pasti"
+      },
+      "rimifon": {
+        "description": "Isoniazide, antitubercolare maggiore",
+        "side_effects": "Neuropatia periferica, epatite",
+        "advice": "Integrazione di vitamina B6 raccomandata"
+      }
+    },
+    "stock_management": {
+      "title": "Gestisci la scorta",
+      "current_stock": "Scorta attuale: {stock} compresse",
+      "confirm": "Conferma"
+    }
+  },
+  "information": {
+    "title": "Informazioni sulla tubercolosi",
+    "links": {
+      "title": "Link utili",
+  "error": "Impossibile aprire il link",
+  "who": {
+    "title": "OMS - Organizzazione Mondiale della Sanità",
+    "description": "Scheda informativa sulla tubercolosi"
+  },
+  "ministry": {
+    "title": "Ministero della Salute - Francia",
+    "description": "Tubercolosi: informazioni ufficiali"
+  },
+  "fight": {
+    "title": "Lotta contro la tubercolosi",
+    "description": "Strategie e azioni in Francia"
+  },
+  "refugees": {
+    "title": "Informazioni per i rifugiati",
+    "description": "Informazioni per i rifugiati"
+  }
+    },
+    "understanding": {
+      "title": "Capire la tubercolosi",
+      "subtitle": "Una malattia infettiva che richiede attenzione",
+      "what_is": "Cos'è la tubercolosi?",
+      "what_is_content": "La tubercolosi è una malattia causata dal batterio chiamato Mycobacterium tuberculosis, che dopo una fase latente, diventa attivo. Questa forma attiva della malattia corrisponde a una moltiplicazione del batterio. È accompagnata da sintomi e richiede un trattamento prolungato con antibiotici specifici.",
+      "transmission": "Come viene trasmessa?",
+      "transmission_content": "La tubercolosi è trasmessa per via aerea da una persona i cui polmoni sono colpiti quando tossisce, starnutisce o parla. La trasmissione richiede un contatto prolungato e stretto con una persona che ha una tubercolosi polmonare contagiosa."
+    },
+    "itl": {
+      "title": "Infezione tubercolare latente (ITL)",
+      "what_is": "Cosa significa ITL?",
+      "what_is_content": "Nell'infezione tubercolare latente, il batterio è neutralizzato, intrappolato grazie alle difese dell'organismo. Questo batterio può rimanere 'dormiente'. La persona potrebbe non sviluppare mai la malattia nella sua vita.",
+      "vs_active": "ITL vs Tubercolosi attiva",
+      "itl_characteristics": "Infezione tubercolare latente",
+      "itl_char_1": "I bacilli sono 'dormienti, neutralizzati'",
+      "itl_char_2": "La persona non è contagiosa",
+      "itl_char_3": "Nessun sintomo",
+      "itl_char_4": "Radiografia normale",
+      "itl_char_5": "Trattamento preventivo per 3 mesi",
+      "active_characteristics": "Tubercolosi attiva",
+      "active_char_1": "I bacilli sono attivi",
+      "active_char_2": "Contagiosa se polmonare",
+      "active_char_3": "Presenza di sintomi",
+      "active_char_4": "Radiografia anormale",
+      "active_char_5": "Trattamento curativo per 6 mesi o più"
+    },
+    "symptoms": {
+      "title": "Sintomi e trattamento",
+      "symptoms_list": "Principali sintomi",
+      "symptom_1": "Tosse persistente (più di 3 settimane)",
+      "symptom_2": "Sangue nell'espettorato",
+      "symptom_3": "Dolori toracici",
+      "symptom_4": "Fatica e debolezza",
+      "symptom_5": "Perdita di peso non intenzionale",
+      "symptom_6": "Febbre e sudorazioni notturne",
+      "symptom_7": "Perdita di appetito",
+      "treatment_title": "Trattamento",
+      "treatment_content": "Il trattamento richiede l'assunzione di diversi medicinali ogni giorno, per diversi mesi. Devono essere presi a stomaco vuoto. In pratica, devono essere presi almeno mezz'ora prima di mangiare.",
+      "important_note": "È molto importante non interrompere il trattamento, altrimenti la malattia potrebbe tornare."
+    },
+    "prevention": {
+      "title": "Prevenzione",
+      "vaccination": "Vaccinazione BCG",
+      "vaccination_content": "La vaccinazione BCG rimane fortemente raccomandata, soprattutto per i bambini sotto i cinque anni con fattori di rischio.",
+      "screening": "Screening da parte dei centri di lotta contro la tubercolosi",
+      "screening_content": "I centri di lotta contro la tubercolosi svolgono un ruolo centrale nella prevenzione organizzando indagini e screening intorno ai casi."
+    },
+    "faq": {
+      "title": "Domande frequenti",
+      "q1": "La tubercolosi è sempre contagiosa?",
+      "a1": "No, solo la tubercolosi polmonare è contagiosa. Quando colpisce altre parti del corpo, non è contagiosa.",
+      "q2": "Quanto dura il trattamento?",
+      "a2": "Il trattamento dura generalmente 6 mesi, a volte di più a seconda del caso. È cruciale seguirlo completamente.",
+      "q3": "La tubercolosi può essere curata?",
+      "a3": "Sì, la tubercolosi è molto trattabile oggi in Francia se il trattamento è seguito correttamente.",
+      "q4": "Chi dovrebbe essere sottoposto a screening?",
+      "a4": "I contatti stretti e le persone in contatto frequente con un paziente sono sottoposti a screening dai team dei centri di lotta contro la tubercolosi."
+    }
+  },
+  "quiz": {
+    "question": "Domanda",
+    "score": "Punteggio",
+    "explanation": "Spiegazione",
+    "restart": "Ricominciare",
+    "home": "Home",
+    "result": {
+      "title": "Quiz completato!",
+      "excellent": "Eccellente! Padroni del soggetto!",
+      "good": "Bene! Hai buone conoscenze.",
+      "average": "Corretto. Ci sono ancora alcuni punti da rivedere.",
+      "needs_improvement": "Sarebbe bene rileggere le informazioni sulla tubercolosi."
+    },
+    "q1": {
+      "question": "Cosa causa la tubercolosi?",
+      "a1": "Un virus",
+      "a2": "Un batterio chiamato Mycobacterium tuberculosis",
+      "a3": "Un fungo",
+      "a4": "Un parassita",
+      "explanation": "La tubercolosi è causata da un batterio chiamato Mycobacterium tuberculosis, noto anche come bacillo di Koch."
+    },
+    "q2": {
+      "question": "Come viene trasmessa la tubercolosi?",
+      "a1": "Per via aerea (tosse, starnuti)",
+      "a2": "Per contatto cutaneo",
+      "a3": "Attraverso acqua contaminata",
+      "a4": "Attraverso punture di insetti",
+      "explanation": "La tubercolosi è trasmessa per via aerea quando una persona infetta tossisce, starnutisce o parla, rilasciando goccioline contenenti il batterio."
+    },
+    "q3": {
+      "question": "Quale forma di tubercolosi è contagiosa?",
+      "a1": "Tubercolosi ossea",
+      "a2": "Tubercolosi renale",
+      "a3": "Tubercolosi polmonare",
+      "a4": "Tubercolosi ganglionare",
+      "explanation": "Solo la tubercolosi polmonare è contagiosa perché colpisce i polmoni e permette una trasmissione per via aerea."
+    },
+    "q4": {
+      "question": "Quanto dura generalmente il trattamento della tubercolosi?",
+      "a1": "2 settimane",
+      "a2": "6 mesi o più",
+      "a3": "1 mese",
+      "a4": "1 anno",
+      "explanation": "Il trattamento della tubercolosi dura generalmente 6 mesi, a volte di più a seconda del caso. È cruciale seguirlo completamente."
+    },
+    "q5": {
+      "question": "Cosa significa ITL?",
+      "a1": "Infezione tubercolare latente",
+      "a2": "Infezione totale lunga",
+      "a3": "Intervento terapeutico locale",
+      "a4": "Immunità limitata alla tubercolosi",
+      "explanation": "ITL significa Infezione Tubercolare Latente. È quando il batterio è presente ma 'dormiente', senza sintomi né contagiosità."
+    },
+    "q6": {
+      "question": "Quando devono essere presi i medicinali contro la tubercolosi?",
+      "a1": "Dopo i pasti",
+      "a2": "Durante i pasti",
+      "a3": "In qualsiasi momento",
+      "a4": "A stomaco vuoto (prima dei pasti)",
+      "explanation": "I medicinali contro la tubercolosi devono essere presi a stomaco vuoto, almeno 30 minuti prima dei pasti o 2 ore dopo."
+    },
+    "q7": {
+      "question": "Qual è il sintomo principale della tubercolosi polmonare?",
+      "a1": "Mal di testa",
+      "a2": "Tosse persistente",
+      "a3": "Dolore addominale",
+      "a4": "Eruzione cutanea",
+      "explanation": "Il sintomo principale della tubercolosi polmonare è una tosse persistente che dura più di 3 settimane."
+    },
+    "q8": {
+      "question": "Cosa succede se il trattamento viene interrotto troppo presto?",
+      "a1": "Niente di speciale",
+      "a2": "Recupero più rapido",
+      "a3": "Rischio di recidiva e resistenza",
+      "a4": "Riduzione degli effetti collaterali",
+      "explanation": "Interrompere il trattamento troppo presto può portare a una recidiva della malattia e allo sviluppo di una resistenza ai medicinali."
+    }
+  },
+  "settings": {
+    "language_choice": "Scelta della lingua",
+    "language_changed": "Lingua cambiata in",
+    "actions": "Azioni",
+    "reset_data": "Reimposta i dati",
+    "reset_description": "Elimina tutti i dati dell'applicazione",
+    "reset_confirmation": "Sei sicuro di voler reimpostare tutti i dati?",
+    "reset_warning": "Questa azione eliminerà:\n• La tua posologia\n• Le tue assunzioni di medicinali\n• Tutte le tue configurazioni",
+    "reset_success": "Dati reimpostati con successo",
+    "quit_app": "Esci dall'applicazione",
+    "quit_description": "Chiudi MaTubercolosi",
+    "quit_confirmation": "Sei sicuro di voler uscire da MaTubercolosi?"
+  },
+  "common": {
+    "cancel": "Annulla",
+    "confirm": "Conferma",
+    "reset": "Reimposta",
+    "quit": "Esci",
+    "close": "Chiudi",
+    "later": "Più tardi"
+  },
+  "notifications": {
+    "fasting_reminder_title": "⏰ Promemoria di digiuno",
+    "fasting_reminder_body": "Tra 2 ore, prendi {medication} {dosage}. Non mangiare né bere nulla ora!",
+    "5min_reminder_title": "🔔 Promemoria vicino",
+    "5min_reminder_body": "Tra 5 minuti: {medication} {dosage} ({tablets} compressa{e})",
+    "time_reminder_title": "💊 È ora!",
+    "time_reminder_body": "Prendi ora: {medication} {dosage} ({tablets} compressa{e})",
+    "fasting_note": " - Da prendere a stomaco vuoto",
+    "permissions_help": "Puoi attivare queste autorizzazioni nelle impostazioni del dispositivo.",
+    "test_simple": "🔔 Test Semplice",
+    "test_sent_immediately": "Notifica di test inviata immediatamente"
+  },
+  "permissions": {
+    "notifications": "Notifiche",
+    "exact_alarms": "Allarmi esatti",
+    "storage": "Archiviazione",
+    "required_title": "Autorizzazioni richieste",
+    "required_message": "L'applicazione ha bisogno delle seguenti autorizzazioni per funzionare correttamente:"
+  },
+  "encouragement": {
+    "regular_taking": [
+      "💊 Ogni assunzione conta! Bravo per questo passo in più.",
+      "🌟 Il tuo impegno fa la differenza. Continua così!",
+      "🎯 Ben fatto! Ogni giorno, costruisci la tua guarigione.",
+      "🌱 Un gesto essenziale, un futuro più sano. Congratulazioni!",
+      "💪 Ti prendi cura di te, e si vede. Bravo!",
+      "🏆 Piccoli gesti, grandi vittorie. Superbo!",
+      "✨ Ogni azione ti avvicina alla salute. Eccellente!"
+    ],
+    "missed_recovery": [
+      "🔄 L'importante è riprendere. Ogni assunzione conta, anche dopo una dimenticanza!",
+      "🤗 Non è grave, l'errore è umano. Concentriamoci su oggi!",
+      "💚 Una dimenticanza capita. Bravo per aver ripreso il trattamento! Continuiamo insieme.",
+      "🌈 Il cammino è a volte pieno di ostacoli, ma tu sei qui! Ben fatto per aver ripreso.",
+      "🚀 Questo piccolo passo è una grande prova della tua determinazione. Andiamo!",
+      "💪 Non molliamo! L'essenziale è perseverare. Bravo per questa ripresa.",
+      "⭐ Mantieni la rotta! Una dimenticanza non ferma il tuo progresso. Bravo per la tua ripresa."
+    ]
+  },
+  "catch_up": {
+    "title": "Recupero dell'assunzione",
+    "button": "Recupera",
+    "fasting_period": "Periodo di digiuno richiesto",
+    "fasting_duration": "2 ore di digiuno",
+    "fasting_rules": "Per le prossime 2 ore:\n• Non mangiare\n• Non bere\n• Non fumare",
+    "timer_title": "Periodo di digiuno in corso",
+    "timer_subtitle": "Resta a digiuno ancora",
+    "ready_title": "✅ Periodo di digiuno terminato!",
+    "ready_message": "Ora puoi prendere il tuo medicinale",
+    "take_now": "Prendi ora",
+    "cancel_catchup": "Annulla il recupero"
+  },
+  "messages": {
+    "medication_added_success": "Medicinale aggiunto con successo",
+    "medication_deleted_success": "Medicinale eliminato con successo",
+    "stock_updated": "Scorta aggiornata: {stock} compresse",
+    "notifications_scheduled": "Notifiche programmate per {medication} alle {time}",
+    "notifications_scheduled_fasting": " (con promemoria di digiuno 2 ore prima)",
+    "notifications_error": "Errore notifiche: {error}",
+    "no_medications_posology": "Nessun medicinale nella tua posologia",
+    "test_scheduled": "Test programmato tra 1 minuto per {medication}",
+    "view_photos_title": "📸 Foto dei medicinali",
+    "close_dialog": "Chiudi",
+    "image_not_available": "Immagine non disponibile",
+    "touch_to_close": "Tocca per chiudere",
+    "touch_to_enlarge": "Tocca per ingrandire",
+    "medication_not_found": "Errore: medicinale non trovato",
+    "link_open_error": "Impossibile aprire il link: {url}",
+    "error": "Errore: {error}",
+    "calendar": {
+      "title": "Calendario",
+      "event_title": "Titolo",
+      "event_description": "Descrizione",
+      "choose_time": "Scegli un orario",
+      "notification": "Notifica",
+      "add": "Aggiungi",
+      "events_today": "Eventi di oggi",
+      "no_events_today": "Nessun evento per oggi.",
+      "all_events": "Tutti gli eventi",
+      "no_events": "Nessun evento registrato."
+    }
+  },
+  "history": {
+    "title": "📊 Cronologia",
+    "week_of": "Settimana del",
+    "before_installation": "Prima dell'installazione",
+    "upcoming": "In arrivo",
+    "taken_count": "✅ {count} preso",
+    "missed_count": "❌ {count} mancati",
+    "details_title": "Dettagli del",
+    "no_data": "Nessun dato per questo giorno",
+    "unknown_medication": "Sconosciuto",
+    "taken_at": "Preso alle",
+    "missed": "Mancato"
+  }
+}

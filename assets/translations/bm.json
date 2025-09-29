@@ -1,0 +1,421 @@
+{
+  "app": {
+    "title": "TB&Me",
+  "home": "Fɔlɔ",
+  "management": "Gestion",
+    "medications": "Daw ya furakɛla",
+    "quiz": "Kalan",
+    "information": "Kalanfɛ",
+    "calendar": "Kalan",
+    "settings": "Kalanw fɛ",
+    "description": "Furakɛla la TB lajɛ"
+  },
+  "home": {
+    "welcome": "I ka kɛ !",
+    "medications_today": "daw ya furakɛla bɛ bi",
+    "daily_dashboard": "Subuga don",
+    "no_medications": "A ye daw ya furakɛla tɛ furu",
+    "configure_medications": "Taa 'Daw ya furakɛla' bɛɛ ka furakɛla ye",
+    "daily_statistics": "Subuga donkiliw",
+    "confirm_taking": "Ka kan furakɛla la",
+    "mark_as_taken": "Ka kan",
+    "mark_taken": "Ka kan\nfurakɛla la",
+    "tablets": "tablet(iw)",
+    "current_stock": "Furakɛla lajɛ don",
+    "stock_after": "Furakɛla lajɛ furakɛla min",
+    "stock": "Lajɛ",
+    "marked_as_taken": "ka kan furakɛla la",
+    "insufficient_stock": "Furakɛla lajɛ tɛ se ! Ko",
+    "tablets_remaining": "tablet(iw) bɛ furu",
+    "take_on_empty_stomach": "Ka furakɛla la a fɛn",
+    "status": {
+      "taken": "Ka furakɛla la",
+      "upcoming": "Bɛ taa",
+      "now": "Kono",
+      "missed": "Ka kɛ"
+    }
+  },
+  "date": {
+    "monday": "Tɛsɛgun",
+    "tuesday": "Tarata",
+    "wednesday": "Araba",
+    "thursday": "Alamisa",
+    "friday": "Juma",
+    "saturday": "Sibiri",
+    "sunday": "Kari",
+    "january": "Zanwuye",
+    "february": "Fewuruye",
+    "march": "Marsi",
+    "april": "Awril",
+    "may": "Mɛ",
+    "june": "Zuyɛn",
+    "july": "Zuluye",
+    "august": "Uti",
+    "september": "Sɛtanburu",
+    "october": "ɔkutɔburu",
+    "november": "Nowanburu",
+    "december": "Desanburu",
+    "monday_short": "Tɛs",
+    "tuesday_short": "Tar",
+    "wednesday_short": "Ara",
+    "thursday_short": "Ala",
+    "friday_short": "Jum",
+    "saturday_short": "Sib",
+    "sunday_short": "Kar"
+  },
+  "medications": {
+    "available_title": "Daw ya furakɛla furu",
+    "add_button": "Taa",
+    "my_posology": "N furakɛla",
+    "no_medication": "A ye daw ya furakɛla tɛ furu",
+    "fasting": "A fɛn",
+    "tablets": "tablet(iw)",
+    "stock": "Lajɛ",
+    "delete": "Soli",
+    "add_dialog_title": "Taa",
+    "time_format": "Subuga don",
+    "time": "Subuga",
+    "change": "Sɔrɔ",
+    "tablets_count": "Tablet(iw)",
+    "take_fasting": "Ka furakɛla la a fɛn",
+    "delete_confirmation": "Ka kan soli la",
+    "delete_question": "I bɛ soli daw ya furakɛla la bi ?",
+    "details": {
+      "description": "Kalanfɛ",
+      "side_effects": "Kalanw bɛɛ",
+      "advice": "Kalan",
+      "see_documentation": "Ka kalankɛla kɛ",
+      "enlarge_hint": "Ka kan kalankɛla la",
+      "close": "Taa"
+    },
+    "pdf": {
+      "documentation_title": "Kalankɛla PDF",
+      "document_available": "Kalankɛla PDF furu",
+      "file": "Fayili",
+      "view": "Ka kɛ",
+      "download": "Ka kɛ",
+      "reading_title": "Ka kalankɛla kɛ",
+      "download_web_only": "Ka kɛ furu ko a bɛɛ sɔrɔ",
+      "storage_permission": "Ka kɛ furu ko a bɛɛ sɔrɔ",
+      "downloaded": "PDF ka kɛ",
+      "download_error": "Ka kɛ furu ko a bɛɛ sɔrɔ",
+      "view_error": "Ka kɛ furu ko a bɛɛ sɔrɔ",
+      "pdf_render_error": "Ka kɛ furu ko a bɛɛ sɔrɔ"
+    },
+    "image": {
+      "not_available": "Dɔnni furu",
+      "tap_to_close": "Ka kan taa la"
+    },
+    "time_label": "Subuga",
+    "drugs": {
+      "rifadine": {
+        "description": "Daw ya TB furakɛla",
+        "side_effects": "Dɔnni furu, kɛlɛ, kɛlɛ furakɛla",
+        "advice": "Ka furakɛla la a fɛn, 1 daminɛ min nu ko 2 daminɛ furakɛla min"
+      },
+      "rifater": {
+        "description": "Rifampicine, isoniazide, pyrazinamide furakɛla",
+        "side_effects": "Kɛlɛ furakɛla, tun furakɛla, fisa",
+        "advice": "3 daw ya furakɛla furu ko 1 tablet la"
+      },
+      "rifinah": {
+        "description": "Rifampicine, isoniazide furakɛla",
+        "side_effects": "Dɔnni furu, kɛlɛ",
+        "advice": "Ka furakɛla la a fɛn, tun daminɛ min nu"
+      },
+      "dexambutol": {
+        "description": "Daw ya TB furakɛla",
+        "side_effects": "Nin furakɛla, tun furakɛla",
+        "advice": "Ka kɛ furakɛla la"
+      },
+      "myambutol": {
+        "description": "Ethambutol, daw ya TB furakɛla",
+        "side_effects": "Nin furakɛla, tun furakɛla",
+        "advice": "Ka kɛ furakɛla la"
+      },
+      "pirilene": {
+        "description": "Pyrazinamide, daw ya TB furakɛla",
+        "side_effects": "Kɛlɛ furakɛla, tun furakɛla",
+        "advice": "Ka kɛ furakɛla la"
+      },
+      "rimactan": {
+        "description": "Rifampicine, daw ya TB furakɛla",
+        "side_effects": "Dɔnni furu",
+        "advice": "Ka furakɛla la a fɛn"
+      },
+      "rimifon": {
+        "description": "Isoniazide, daw ya TB furakɛla",
+        "side_effects": "Nin furakɛla, kɛlɛ furakɛla",
+        "advice": "Ka furakɛla la a fɛn"
+      }
+    },
+    "stock_management": {
+      "title": "Ka lajɛ kɛ",
+      "current_stock": "Lajɛ don: {stock} tablet(iw)",
+      "confirm": "Ka kan"
+    }
+  },
+  "information": {
+    "title": "TB kalankɛla",
+    "links": {
+      "title": "Kalankɛla furu",
+      "error": "Ka kɛ furu",
+  "who": {
+    "title": "OMS - Dɔnni furu ka kɛ",
+    "description": "TB kalankɛla"
+  },
+  "ministry": {
+    "title": "Ministère de la Santé - Faransi",
+    "description": "TB: kalankɛla furu"
+  },
+  "fight": {
+    "title": "TB furakɛla",
+    "description": "Stratégies et actions en Faransi"
+  },
+  "refugees": {
+    "title": "Réfugiés.info",
+    "description": "Kalankɛla furu"
+  }
+    },
+    "understanding": {
+      "title": "Ka TB kɛ",
+      "subtitle": "Dɔnni ko a bɛ furakɛla la",
+      "what_is": "TB bɛɛ dɔ ?",
+      "what_is_content": "TB bɛ dɔnni ko a bɛ furakɛla la, a ye Mycobacterium tuberculosis furakɛla, a bɛ furakɛla la a fɛn, a bɛ dɔnni furakɛla la.",
+      "transmission": "A bɛ sɔrɔ bɔ ?",
+      "transmission_content": "TB bɛ sɔrɔ bɔ a fɛn, a bɛ furakɛla la a fɛn, a bɛ dɔnni furakɛla la."
+    },
+    "itl": {
+      "title": "ITL",
+      "what_is": "ITL bɛɛ dɔ ?",
+      "what_is_content": "ITL bɛ dɔnni ko a bɛ furakɛla la, a ye TB furakɛla, a bɛ furakɛla la a fɛn, a bɛ dɔnni furakɛla la.",
+      "vs_active": "ITL vs TB furakɛla",
+      "itl_characteristics": "ITL",
+      "itl_char_1": "Dɔnni furu",
+      "itl_char_2": "A tɛ sɔrɔ",
+      "itl_char_3": "A tɛ dɔnni furu",
+      "itl_char_4": "Dɔnni furu",
+      "itl_char_5": "3 kalo furakɛla la",
+      "active_characteristics": "TB furakɛla",
+      "active_char_1": "Dɔnni furu",
+      "active_char_2": "A bɛ sɔrɔ",
+      "active_char_3": "A bɛ dɔnni furu",
+      "active_char_4": "Dɔnni furu",
+      "active_char_5": "6 kalo furakɛla la"
+    },
+    "symptoms": {
+      "title": "Dɔnniw ka furakɛla",
+      "symptoms_list": "Dɔnniw furu",
+      "symptom_1": "Tusi furakɛla (3 subuga saba)",
+      "symptom_2": "Ji furakɛla",
+      "symptom_3": "Kɛlɛ furakɛla",
+      "symptom_4": "Fisa ka tun",
+      "symptom_5": "Sɔrɔ furakɛla",
+      "symptom_6": "Taabu ka tun",
+      "symptom_7": "Dɔnni furakɛla",
+      "treatment_title": "Furakɛla",
+      "treatment_content": "Furakɛla bɛ kalo furu, a bɛ furakɛla la a fɛn, a bɛ 30 daminɛ min nu ko 2 daminɛ furakɛla min.",
+      "important_note": "A ma ka furakɛla la, a bɛ dɔnni furakɛla la."
+    },
+    "prevention": {
+      "title": "Kalanw",
+      "vaccination": "BCG furakɛla",
+      "vaccination_content": "BCG furakɛla bɛ furu, a bɛ denmisɛnw furu ko a bɛ 5 sɔrɔ min.",
+      "screening": "TB furakɛla ka kɛ",
+      "screening_content": "TB furakɛla ka kɛ bɛ furu, a bɛ denmisɛnw furu ko a bɛ furakɛla la."
+    },
+    "faq": {
+      "title": "Kalanw furu",
+      "q1": "TB bɛ sɔrɔ ?",
+      "a1": "Ayi, TB bɛ sɔrɔ ko a bɛ furakɛla la.",
+      "q2": "Furakɛla bɛ kalo saba ?",
+      "a2": "Furakɛla bɛ 6 kalo saba, a bɛ furakɛla la.",
+      "q3": "TB bɛ furakɛla ?",
+      "a3": "Hɛɛ, TB bɛ furakɛla ko a bɛ furakɛla la.",
+      "q4": "An bɛ furakɛla ?",
+      "a4": "Denmisɛnw furu ko a bɛ furakɛla la."
+    }
+  },
+  "quiz": {
+    "question": "Kalan",
+    "score": "Don",
+    "explanation": "Kalanfɛ",
+    "restart": "Fɔlɔ",
+    "home": "Fɔlɔ",
+    "result": {
+      "title": "Kalan bɛ furu !",
+      "excellent": "Ka kan ! I bɛ kalankɛla la.",
+      "good": "Ka kan ! I bɛ kalankɛla la.",
+      "average": "Ka kan. I bɛ kalankɛla la.",
+      "needs_improvement": "I bɛ kalankɛla la."
+    },
+    "q1": {
+      "question": "TB bɛɛ dɔ ?",
+      "a1": "Virus",
+      "a2": "Mycobacterium tuberculosis",
+      "a3": "Fungus",
+      "a4": "Parasite",
+      "explanation": "TB bɛ dɔnni ko a bɛ furakɛla la, a ye Mycobacterium tuberculosis furakɛla."
+    },
+    "q2": {
+      "question": "TB bɛ sɔrɔ bɔ ?",
+      "a1": "A fɛn",
+      "a2": "Nin furakɛla",
+      "a3": "Ji furakɛla",
+      "a4": "Dɔnni furakɛla",
+      "explanation": "TB bɛ sɔrɔ bɔ a fɛn."
+    },
+    "q3": {
+      "question": "TB furakɛla bɛɛ dɔ ?",
+      "a1": "TB furakɛla",
+      "a2": "TB furakɛla",
+      "a3": "TB furakɛla",
+      "a4": "TB furakɛla",
+      "explanation": "TB furakɛla bɛ furu ko a bɛ furakɛla la."
+    },
+    "q4": {
+      "question": "Furakɛla bɛ kalo saba ?",
+      "a1": "2 subuga",
+      "a2": "6 kalo saba",
+      "a3": "1 kalo",
+      "a4": "1 san",
+      "explanation": "Furakɛla bɛ 6 kalo saba, a bɛ furakɛla la."
+    },
+    "q5": {
+      "question": "ITL bɛɛ dɔ ?",
+      "a1": "ITL",
+      "a2": "ITL",
+      "a3": "ITL",
+      "a4": "ITL",
+      "explanation": "ITL bɛ dɔnni ko a bɛ furakɛla la."
+    },
+    "q6": {
+      "question": "Daw ya TB furakɛla bɛ furakɛla bɔ ?",
+      "a1": "Furakɛla min",
+      "a2": "Furakɛla la",
+      "a3": "A bɛ furakɛla la",
+      "a4": "A fɛn",
+      "explanation": "Daw ya TB furakɛla bɛ furakɛla la a fɛn."
+    },
+    "q7": {
+      "question": "TB furakɛla bɛɛ dɔ ?",
+      "a1": "Tun furakɛla",
+      "a2": "Tusi furakɛla",
+      "a3": "Kɛlɛ furakɛla",
+      "a4": "Dɔnni furakɛla",
+      "explanation": "TB furakɛla bɛ tusi furakɛla."
+    },
+    "q8": {
+      "question": "Furakɛla bɛ furakɛla bɔ ?",
+      "a1": "A tɛ dɔnni",
+      "a2": "A bɛ furakɛla la",
+      "a3": "A bɛ furakɛla la",
+      "a4": "A bɛ furakɛla la",
+      "explanation": "Furakɛla bɛ furakɛla la a bɛ furakɛla la."
+    }
+  },
+  "settings": {
+    "language_choice": "Kan furu",
+    "language_changed": "Kan furu",
+    "actions": "Dɔw",
+    "reset_data": "Dɔw furu",
+    "reset_description": "Dɔw furu",
+    "reset_confirmation": "I bɛ dɔw furu ?",
+    "reset_warning": "Dɔw furu bɛ furu:\n• N furakɛla\n• N furakɛla\n• N furakɛla",
+    "reset_success": "Dɔw furu",
+    "quit_app": "Taa",
+    "quit_description": "Taa TB&Me",
+    "quit_confirmation": "I bɛ taa TB&Me ?"
+  },
+  "common": {
+    "cancel": "Soli",
+    "confirm": "Ka kan",
+    "reset": "Fɔlɔ",
+    "quit": "Taa",
+    "close": "Taa",
+    "later": "Mɔgɔ"
+  },
+  "notifications": {
+    "fasting_reminder_title": "⏰ Fɛn furakɛla",
+    "fasting_reminder_body": "2 daminɛ min, ka {medication} {dosage} furakɛla. A ma ka furakɛla la !",
+    "5min_reminder_title": "🔔 5 daminɛ min",
+    "5min_reminder_body": "5 daminɛ min: {medication} {dosage} ({tablets} tablet(iw))",
+    "time_reminder_title": "💊 Kono !",
+    "time_reminder_body": "Kono: {medication} {dosage} ({tablets} tablet(iw))",
+    "fasting_note": " - Ka furakɛla la a fɛn",
+    "permissions_help": "I bɛ dɔw furu ko a bɛ furakɛla la.",
+    "test_simple": "🔔 Kalan furu",
+    "test_sent_immediately": "Kalan furu"
+  },
+  "permissions": {
+    "notifications": "Kalankɛla",
+    "exact_alarms": "Kalankɛla furu",
+    "storage": "Lajɛ",
+    "required_title": "Dɔw furu",
+    "required_message": "TB&Me bɛ dɔw furu:"
+  },
+  "encouragement": {
+    "regular_taking": [
+      "💊 Furakɛla bɛ furu ! Ka kan.",
+      "🌟 I bɛ furakɛla la. Ka kan.",
+      "🎯 Ka kan ! I bɛ furakɛla la.",
+      "🌱 I bɛ furakɛla la. Ka kan.",
+      "💪 I bɛ furakɛla la. Ka kan.",
+      "🏆 I bɛ furakɛla la. Ka kan.",
+      "✨ I bɛ furakɛla la. Ka kan."
+    ],
+    "missed_recovery": [
+      "🔄 I bɛ furakɛla la. Ka kan.",
+      "🤗 I bɛ furakɛla la. Ka kan.",
+      "💚 I bɛ furakɛla la. Ka kan.",
+      "🌈 I bɛ furakɛla la. Ka kan.",
+      "🚀 I bɛ furakɛla la. Ka kan.",
+      "💪 I bɛ furakɛla la. Ka kan.",
+      "⭐ I bɛ furakɛla la. Ka kan."
+    ]
+  },
+  "catch_up": {
+    "title": "Furakɛla la",
+    "button": "Furakɛla",
+    "fasting_period": "Fɛn furakɛla",
+    "fasting_duration": "2 daminɛ furakɛla",
+    "fasting_rules": "2 daminɛ min:\n• A ma ka furakɛla la\n• A ma ka ji la\n• A ma ka sigi la",
+    "timer_title": "Fɛn furakɛla",
+    "timer_subtitle": "Fɛn furakɛla",
+    "ready_title": "✅ Fɛn furakɛla !",
+    "ready_message": "I bɛ furakɛla la",
+    "take_now": "Furakɛla",
+    "cancel_catchup": "Soli furakɛla"
+  },
+  "messages": {
+    "medication_added_success": "Daw ya furakɛla taa",
+    "medication_deleted_success": "Daw ya furakɛla soli",
+    "stock_updated": "Lajɛ: {stock} tablet(iw)",
+    "notifications_scheduled": "Kalankɛla furu {medication} {time}",
+    "notifications_scheduled_fasting": " (2 daminɛ furakɛla min)",
+    "notifications_error": "Kalankɛla furu: {error}",
+    "no_medications_posology": "A ye daw ya furakɛla tɛ furu",
+    "test_scheduled": "Kalan furu 1 daminɛ min {medication}",
+    "view_photos_title": "📸 Daw ya furakɛla dɔnniw",
+    "close_dialog": "Taa",
+    "image_not_available": "Dɔnni furu",
+    "touch_to_close": "Ka kan taa la",
+    "touch_to_enlarge": "Ka kan kalankɛla la",
+    "medication_not_found": "Daw ya furakɛla furu",
+    "link_open_error": "Ka kɛ furu: {url}",
+    "error": "Dɔnni furu: {error}"
+  },
+  "history": {
+    "title": "📊 Kalankɛla",
+    "week_of": "Subuga",
+    "before_installation": "Taa min",
+    "upcoming": "Bɛ taa",
+    "taken_count": "✅ {count} furakɛla",
+    "missed_count": "❌ {count} ka kɛ",
+    "details_title": "Kalankɛla",
+    "no_data": "A tɛ kalankɛla furu",
+    "unknown_medication": "Furu",
+    "taken_at": "Furakɛla",
+    "missed": "Ka kɛ"
+  }
+}
